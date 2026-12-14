@@ -2,9 +2,7 @@
 <p align="center">Hilman Kanzi - 109082500214</p>
 
 ## Dasar Teori
-isi dengan penjelasan dasar teori disertai referensi jurnal (gunakan kurung siku [] untuk pernyataan yang mengambil refernsi dari jurnal).
-contoh :
-Linked list atau yang disebut juga senarai berantai adalah Salah satu bentuk struktur data yang berisi kumpulan data yang tersusun secara sekuensial, saling bersambungan, dinamis, dan terbatas[1]. Linked list terdiri dari sejumlah node atau simpul yang dihubungkan secara linier dengan bantuan pointer.
+Multi linked list adalah salah satu bentuk struktur data yang terdiri dari dua atau lebih linked list yang saling terhubung dan memiliki hubungan satu-ke-banyak antar elemennya[1]. Multi linked list terdiri dari list induk dan satu atau lebih list anak yang melekat pada setiap simpul induk dengan bantuan penunjuk. Pada praktikum ini, saya menerapkan konsep multi linked list dengan membangun dua bagian utama, yaitu list induk yang menyimpan data kategori makanan dan list anak yang menyimpan daftar menu makanan untuk setiap kategori tersebut[1]. Setiap simpul pada list induk tidak hanya menyimpan informasi kategori, tetapi juga memiliki penunjuk yang terhubung ke list anak masing-masing, sehingga satu kategori dapat menampung banyak menu makanan sekaligus secara terstruktur[2]. Saya juga mengimplementasikan berbagai operasi dasar mulai dari penambahan data di posisi awal, akhir, maupun setelah simpul tertentu, pencarian data berdasarkan ID, pemutakhiran informasi, hingga penghapusan yang sekaligus membersihkan data anak ketika data induknya dihapus, sehingga memori tetap terkelola dengan baik dan tidak terjadi data yang tertinggal[1]. Melalui praktikum ini, saya memahami bagaimana mengelola data yang memiliki hubungan hierarkis, di mana setiap perubahan pada satu bagian tidak akan merusak bagian lainnya, serta bagaimana merancang struktur data yang fleksibel dan mudah dikelola untuk data yang bersifat berkelompok[2].
 
 ### A. Multi Linked List<br/>
 
